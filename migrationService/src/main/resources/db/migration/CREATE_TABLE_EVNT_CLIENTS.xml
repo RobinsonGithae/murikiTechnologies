@@ -1,0 +1,152 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+                   xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+                   xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.8.xsd">
+
+    <property name="schema.EVNT_CLIENTS" value="EVENTS_DB"/>
+    <property name="table.EVNT_CLIENTS" value="EVNT_CLIENTS" global="false"/>
+
+    <changeSet id="20261228-EVNT_CLIENTS-create" author="robinson.githae">
+        <preConditions onFail="MARK_RAN">
+            <not>
+                <tableExists tableName="${table.EVNT_CLIENTS}"
+                             schemaName="${schema.EVNT_CLIENTS}"/>
+            </not>
+        </preConditions>
+        <createTable tableName="${table.EVNT_CLIENTS}" schemaName="${schema.EVNT_CLIENTS}">
+            <column name="CLNT_CODE" type="numeric(18,0)">
+                <constraints primaryKey="true" nullable="false"/>
+            </column>
+            <column name="CLNT_DOB" type="DATE"/>
+            <column name="CLNT_SHT_DESC" type="varchar(20)"/>
+            <column name="CLNT_NAME" type="varchar(20)"/>
+            <column name="CLNT_OTHER_NAMES" type="varchar(60)"/>
+            <column name="CLNT_SURNAME" type="varchar(60)"/>
+            <column name="CLNT_ID_REG_NO" type="varchar(15)"/>
+            <column name="CLNT_MARITAL_STATUS" type="varchar(10)"/>
+            <column name="CLNT_PIN" type="varchar(10)"/>
+            <column name="CLNT_SMS_TEL" type="varchar(20)"/>
+            <column name="CLNT_OCCUPATION" type="varchar(20)"/>
+            <column name="CLNT_ID_TYPE" type="varchar(20)"/>
+            <column name="CLNT_POSTAL_ADDRS" type="varchar(20)"/>
+            <column name="CLNT_PASSPORT_NO" type="varchar(20)"/>
+            <column name="CLNT_EMAIL_ADDRS" type="varchar(20)"/>
+            <column name="CLNT_TEL" type="varchar(20)"/>
+            <column name="CLNT_TEL2" type="varchar(20)"/>
+            <column name="CLNT_FAX" type="varchar(20)"/>
+            <column name="CLNT_GENDER" type="varchar(10)"/>
+            <column name="CLNT_TITLE" type="varchar(10)"/>
+            <column name="CLNT_CLIENT_LEVEL" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_NAME_1" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_NAME_2" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_EMAIL_1" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_EMAIL_2" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_PHONE_1" type="varchar(10)"/>
+            <column name="CLNT_CNTCT_PHONE_2" type="varchar(10)"/>
+            <column name="CLNT_WEF" type="DATE"/>
+            <column name="CLNT_WET" type="DATE"/>
+            <column name="CLNT_ORG_CODE" type="numeric"/>
+            <column name="CLNT_COU_CODE" type="numeric"/>
+            <column name="CLNT_TWN_CODE" type="numeric"/>
+            <column name="CLNT_BRN_CODE" type="numeric"/>
+            <column name="CLNT_OCC_CODE" type="numeric"/>
+            <column name="CLNT_STATUS" type="varchar(10)"/>
+            <column name="CLNT_TYPE" type="varchar(10)"/>
+            <column name="CLNT_BUSINESS" type="varchar(10)"/>
+            <column name="CLNT_NATURE_OF_BUSINESS" type="varchar(10)"/>
+
+        </createTable>
+    </changeSet>
+
+<!--    <changeSet id="20260605-GIN_FIDELITY_GUARANTEES-col-fdg-no-deps" author="robinson.githae">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--            <not>-->
+<!--                <columnExists tableName="${table.GIN_FIDELITY_GUARANTEES}"-->
+<!--                              schemaName="${schema.GIN_FIDELITY_GUARANTEES}" columnName="FDG_NO_DEPS"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}">-->
+<!--            <column name="FDG_NO_DEPS" type="numeric(18,0)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20260605-GIN_FIDELITY_GUARANTEES-col-fdg-dob" author="robinson.githae">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--            <not>-->
+<!--                <columnExists tableName="${table.GIN_FIDELITY_GUARANTEES}"-->
+<!--                              schemaName="${schema.GIN_FIDELITY_GUARANTEES}" columnName="FDG_DOB"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}">-->
+<!--            <column name="FDG_DOB" type="DATE"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20260605-GIN_FIDELITY_GUARANTEES-col-fdg-address" author="robinson.githae">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--            <not>-->
+<!--                <columnExists tableName="${table.GIN_FIDELITY_GUARANTEES}"-->
+<!--                              schemaName="${schema.GIN_FIDELITY_GUARANTEES}" columnName="FDG_ADDRESS"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}">-->
+<!--            <column name="FDG_ADDRESS" type="varchar(20)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+
+
+<!--    -->
+<!--    <changeSet id="20260606-GIN_FIDELITY_GUARANTEES-mod-col-fdg-code-oracle" author="robinson.githae" dbms="oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--        </preConditions>-->
+<!--        <sql splitStatements="false" endDelimiter="/">-->
+<!--            <![CDATA[-->
+<!--            DECLARE-->
+<!--                    v_orig_exists PLS_INTEGER;-->
+<!--                    v_tmp_exists  PLS_INTEGER;-->
+<!--                    v_data_type   ALL_TAB_COLUMNS.DATA_TYPE%TYPE;-->
+<!--                    v_data_precision ALL_TAB_COLUMNS.DATA_PRECISION%TYPE;-->
+<!--            BEGIN-->
+<!--                SELECT COUNT(*) INTO v_tmp_exists FROM ALL_TAB_COLUMNS-->
+<!--                WHERE OWNER = UPPER('${schema.GIN_FIDELITY_GUARANTEES}') AND TABLE_NAME = UPPER('${table.GIN_FIDELITY_GUARANTEES}') AND COLUMN_NAME = UPPER('FDG_CODE_TMP');-->
+<!--                SELECT COUNT(*) INTO v_orig_exists FROM ALL_TAB_COLUMNS-->
+<!--                WHERE OWNER = UPPER('${schema.GIN_FIDELITY_GUARANTEES}') AND TABLE_NAME = UPPER('${table.GIN_FIDELITY_GUARANTEES}') AND COLUMN_NAME = UPPER('FDG_CODE');-->
+
+<!--                IF v_orig_exists = 0 AND v_tmp_exists > 0 THEN-->
+<!--                    EXECUTE IMMEDIATE 'ALTER TABLE ${schema.GIN_FIDELITY_GUARANTEES}.${table.GIN_FIDELITY_GUARANTEES} RENAME COLUMN FDG_CODE_TMP TO FDG_CODE';-->
+<!--                ELSIF v_orig_exists > 0 THEN-->
+<!--                        SELECT DATA_TYPE, DATA_PRECISION INTO v_data_type, v_data_precision FROM ALL_TAB_COLUMNS-->
+<!--                        WHERE OWNER = UPPER('${schema.GIN_FIDELITY_GUARANTEES}') AND TABLE_NAME = UPPER('${table.GIN_FIDELITY_GUARANTEES}') AND COLUMN_NAME = UPPER('FDG_CODE');-->
+
+<!--                        IF v_data_type IN ('NUMBER') THEN-->
+<!--                            IF v_data_precision IS NOT NULL AND v_data_precision < 18 THEN-->
+<!--                                EXECUTE IMMEDIATE 'ALTER TABLE ${schema.GIN_FIDELITY_GUARANTEES}.${table.GIN_FIDELITY_GUARANTEES} MODIFY FDG_CODE NUMBER(18,0)';-->
+<!--                            END IF;-->
+<!--                        END IF;-->
+<!--                END IF;-->
+<!--            END;-->
+<!--            /-->
+<!--            ]]>-->
+<!--        </sql>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20260606-GIN_FIDELITY_GUARANTEES-mod-col-fdg-code" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--        </preConditions>-->
+<!--        <modifyDataType schemaName="${schema.GIN_FIDELITY_GUARANTEES}" tableName="${table.GIN_FIDELITY_GUARANTEES}" columnName="FDG_CODE" newDataType="numeric(18,0)"/>-->
+<!--    </changeSet>-->
+<!--    -->
+<!--    <changeSet id="20260606-GIN_FIDELITY_GUARANTEES-mod-col-fdg-est-emp-no" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_FIDELITY_GUARANTEES}" schemaName="${schema.GIN_FIDELITY_GUARANTEES}"/>-->
+<!--        </preConditions>-->
+<!--        <modifyDataType schemaName="${schema.GIN_FIDELITY_GUARANTEES}" tableName="${table.GIN_FIDELITY_GUARANTEES}" columnName="FDG_EST_EMP_NO" newDataType="numeric(18,0)"/>-->
+<!--    </changeSet>-->
+
+</databaseChangeLog>

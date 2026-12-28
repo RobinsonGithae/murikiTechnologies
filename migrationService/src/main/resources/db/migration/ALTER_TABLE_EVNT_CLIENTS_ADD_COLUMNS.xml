@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+<!--    <property name="schema.GIN_POLICY_TAXES" value="TQ_GIS"/>-->
+<!--    <property name="table.GIN_POLICY_TAXES" value="GIN_POLICY_TAXES" global="false"/>-->
+
+<!--    <changeSet id="1779981304852-1-oracle" author="sylvia.achieng" dbms="oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_MANDATORY"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_MANDATORY" type="VARCHAR2(1 CHAR)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="1779981304852-1" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_MANDATORY"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_MANDATORY" type="varchar(1)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX_OVERRIDE-oracle-1" author="robinson.githae" dbms="oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_OVERRIDE"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_OVERRIDE" type="VARCHAR2(1 BYTE)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX_OVERRIDE-1" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_OVERRIDE"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_OVERRIDE" type="varchar(1)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX-POL-BINDER-POLICY-oracle-1" author="robinson.githae" dbms="oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_POL_BINDER_POLICY"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_POL_BINDER_POLICY" type="VARCHAR2(1 CHAR)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX-POL-BINDER-POLICY-1" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_POL_BINDER_POLICY"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_POL_BINDER_POLICY" type="varchar(1)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX-TRAC-TRNT-CODE-oracle-1" author="robinson.githae" dbms="oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_TRAC_TRNT_CODE"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_TRAC_TRNT_CODE" type="VARCHAR2(8 BYTE)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+<!--    <changeSet id="20261105-ADD-COLUMN-PTX-TRAC-TRNT-CODE-1" author="robinson.githae" dbms="!oracle">-->
+<!--        <preConditions onFail="MARK_RAN">-->
+<!--            <tableExists tableName="${table.GIN_POLICY_TAXES}" schemaName="${schema.GIN_POLICY_TAXES}"/>-->
+<!--            <not>-->
+<!--                <columnExists schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}"-->
+<!--                              columnName="PTX_TRAC_TRNT_CODE"/>-->
+<!--            </not>-->
+<!--        </preConditions>-->
+<!--        <addColumn schemaName="${schema.GIN_POLICY_TAXES}" tableName="${table.GIN_POLICY_TAXES}">-->
+<!--            <column name="PTX_TRAC_TRNT_CODE" type="varchar(8)"/>-->
+<!--        </addColumn>-->
+<!--    </changeSet>-->
+
+</databaseChangeLog>

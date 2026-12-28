@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                      http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.9.xsd">
+
+    <!--the include order determines which cripts are executed before the others say constraints are executed before creating any table-->
+<!--    <includeAll path="db/missingConstraintsMigrationFiles/"/>-->
+<!--    <includeAll path="db/missingSequencesMigrationScripts/"/>-->
+<!--    <includeAll path="db/missingTablesMigrationScripts/"/>-->
+
+    <includeAll path="db/migration/"/>
+</databaseChangeLog>
